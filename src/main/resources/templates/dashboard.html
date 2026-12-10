@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudySphere | Dashboard</title>
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">S</div>
+            <span th:text="${appName}">StudySphere</span>
+        </div>
+
+        <p class="menu-label">MENU</p>
+
+        <div class="nav-item active">▦ &nbsp; Dashboard</div>
+        <div class="nav-item">✓ &nbsp; My Tasks</div>
+        <div class="nav-item">▤ &nbsp; My Notes</div>
+        <div class="nav-item">▣ &nbsp; Calendar</div>
+        <div class="nav-item">♧ &nbsp; Teams</div>
+
+        <p class="menu-label workspace-label">WORKSPACES</p>
+
+        <div class="nav-item">🎓 &nbsp; College</div>
+        <div class="nav-item">💼 &nbsp; Office</div>
+        <div class="nav-item">✦ &nbsp; Personal</div>
+
+        <div class="sidebar-footer">
+            <div class="avatar">S</div>
+            <div>
+                <strong>Sakthivel</strong>
+                <small>My Workspace</small>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">YOUR PRODUCTIVITY SPACE</p>
+
+                <h1>
+                    Welcome back, Sakthivel!
+                </h1>
+
+                <p class="subtitle"
+                   th:text="${tagline}">
+                    Learn Together. Work Smarter. Grow Together.
+                </p>
+            </div>
+
+            <div class="date-card">
+                <span>YOUR SPACE</span>
+                <strong>StudySphere</strong>
+            </div>
+        </header>
+
+
+        <!-- SAMPLE STATISTICS -->
+
+        <!-- DASHBOARD STATISTICS -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <span class="stat-label">Total Tasks</span>
+                <div class="stat-number" th:text="${totalTasks}">0</div>
+                <span class="stat-note">Across all workspaces</span>
+            </div>
+
+            <div class="stat-card completed-card">
+                <span class="stat-label">Completed</span>
+                <div class="stat-number" th:text="${completedTasks}">0</div>
+                <span class="stat-note">Successfully completed</span>
+            </div>
+
+            <div class="stat-card pending-card">
+                <span class="stat-label">Pending</span>
+                <div class="stat-number" th:text="${pendingTasks}">0</div>
+                <span class="stat-note">Awaiting completion</span>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-label">In Progress</span>
+                <div class="stat-number"
+                     th:text="${inProgressTasks}">0</div>
+                <span class="stat-note">Currently being worked on</span>
+            </div>
+
+        </section>
+
+        <!-- WORKSPACE SECTION -->
+        <section class="section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>My Workspaces</h2>
+                    <p>Choose where you want to focus today.</p>
+                </div>
+
+                <span class="section-tag">3 Spaces</span>
+            </div>
+
+
+            <div class="workspace-grid">
+
+                <div class="workspace-card college">
+                    <div class="workspace-icon">🎓</div>
+                    <h3>College Workspace</h3>
+                    <p>Courses, assignments and study groups.</p>
+                    <span class="workspace-status">Learning space</span>
+                </div>
+
+                <div class="workspace-card office">
+                    <div class="workspace-icon">💼</div>
+                    <h3>Office Workspace</h3>
+                    <p>Projects, meetings and teamwork.</p>
+                    <span class="workspace-status">Work space</span>
+                </div>
+
+                <div class="workspace-card personal">
+                    <div class="workspace-icon">✦</div>
+                    <h3>Personal Workspace</h3>
+                    <p>Goals, habits and personal plans.</p>
+                    <span class="workspace-status">Personal space</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LOWER DASHBOARD -->
+        <div class="content-grid">
+
+            <section class="panel">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Recent Tasks</h2>
+                        <p>A preview of your daily activities.</p>
+                    </div>
+                </div>
+
+
+                <div th:if="${#lists.isEmpty(recentTasks)}">
+                    <p>No tasks available. Start by adding your first task!</p>
+                </div>
+
+                <div th:each="task : ${recentTasks}" class="task-row">
+
+                    <span class="task-dot purple"></span>
+
+                    <div class="task-details">
+                        <strong th:text="${task.title}">Task Title</strong>
+                        <small th:text="${task.workspace}">Workspace</small>
+                    </div>
+
+                    <span class="task-status"
+                          th:text="${task.status}">
+        PENDING
+    </span>
+
+                </div>
+
+
+            </section>
+
+
+            <section class="panel focus-panel">
+
+                <h2>Your Focus</h2>
+
+                <p>Small steps make meaningful progress.</p>
+
+                <div class="focus-circle">
+                    <div>
+                        <strong th:text="${completionPercentage + '%'}">0%</strong>
+                        <small>Sample progress</small>
+                    </div>
+                </div>
+
+                <p class="focus-message">
+                    Keep moving towards your goals!
+                </p>
+
+            </section>
+
+        </div>
+
+
+        <footer class="footer">
+            StudySphere · Learn Together. Work Smarter. Grow Together.
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

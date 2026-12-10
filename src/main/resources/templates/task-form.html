@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudySphere | Task Form</title>
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<main class="main-content">
+
+    <h1 th:text="${task.id == null} ? 'Create New Task' : 'Edit Task'">
+        Create New Task
+    </h1>
+
+    <p>Manage your task details below.</p>
+
+    <form class="task-form"
+          th:action="${task.id == null} ? @{/tasks} : @{/tasks/update}"
+          th:object="${task}"
+          method="post">
+
+        <!-- Preserve the existing task ID during editing -->
+        <input type="hidden" th:field="*{id}">
+
+        <label>Task Title</label>
+        <input type="text"
+               th:field="*{title}"
+               placeholder="Enter task title"
+               required>
+
+        <label>Description</label>
+        <textarea th:field="*{description}"
+                  placeholder="Describe your task"></textarea>
+
+        <label>Workspace</label>
+        <select th:field="*{workspace}" required>
+            <option value="">Select workspace</option>
+            <option value="College">College</option>
+            <option value="Office">Office</option>
+            <option value="Personal">Personal</option>
+        </select>
+
+        <label>Priority</label>
+        <select th:field="*{priority}" required>
+            <option value="">Select priority</option>
+            <option value="HIGH">High</option>
+            <option value="MEDIUM">Medium</option>
+            <option value="LOW">Low</option>
+        </select>
+
+        <label>Status</label>
+        <select th:field="*{status}" required>
+            <option value="">Select status</option>
+            <option value="PENDING">Pending</option>
+            <option value="IN_PROGRESS">In Progress</option>
+            <option value="COMPLETED">Completed</option>
+        </select>
+
+        <label>Due Date</label>
+        <input type="date" th:field="*{dueDate}" required>
+
+        <button type="submit"
+                th:text="${task.id == null} ? 'Save Task' : 'Update Task'">
+            Save Task
+        </button>
+
+        <a th:href="@{/tasks}">Cancel</a>
+
+    </form>
+
+</main>
+
+</body>
+</html>
