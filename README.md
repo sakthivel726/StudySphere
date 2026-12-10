@@ -1,45 +1,48 @@
 # StudySphere 📚
 
-StudySphere is a web-based task management application designed to help users organize, manage, and track their daily tasks efficiently.
+### Smart Task Management Web Application
 
-## ✨ Features
+StudySphere is a Java-based web application designed to help users organize tasks, manage daily activities and monitor their productivity through a centralized dashboard.
 
-- User-friendly dashboard
-- Create and manage tasks
-- View all tasks in one place
-- Update and organize tasks
-- Simple and clean user interface
+## ✨ Current Features
 
-## 🛠️ Technologies Used
+- Centralized productivity dashboard
+- College, office and personal workspace overview
+- Task management foundation
+- Clean and user-friendly interface
 
-- Java
+## 🛠️ Technology Stack
+
+- Java 21
 - Spring Boot
 - Maven
-- HTML
-- CSS
 - Thymeleaf
+- HTML5
+- CSS3
+- H2 Database
+- Spring Data JPA
 
-## 📂 Project Structure
+## 🏗️ Architecture
 
-```text
-StudySphere/
-├── src/
-│   ├── main/
-│   │   ├── java/
-│   │   └── resources/
-│   └── test/
-├── .gitignore
-├── pom.xml
-└── mvnw
-```
+The application follows a layered Spring Boot architecture:
 
-## ▶️ How to Run
+- Controller: Handles web requests.
+- Service: Manages business logic.
+- Repository: Handles database operations.
+- Model: Represents application data.
+- Templates: Renders web pages using Thymeleaf.
 
-1. Clone this repository.
-2. Open the project in your IDE.
-3. Build the project using Maven.
-4. Run the Spring Boot application.
-5. Open the application in your browser.
+## 🚀 Future Enhancements
+
+- Complete task creation, editing and deletion.
+- Task priorities and deadline management.
+- Advanced search, filtering and sorting.
+- Calendar and reminder integration.
+- Collaborative workspaces.
+- Real-time team collaboration.
+- Productivity analytics.
+- AI-powered productivity assistance.
+- Mobile application support.
 
 ## 👨‍💻 Developer
 
@@ -49,4 +52,4 @@ GitHub: [sakthivel726](https://github.com/sakthivel726)
 
 ---
 
-⭐ If you find this project interesting, consider giving it a star!
+*StudySphere is actively under development.*
