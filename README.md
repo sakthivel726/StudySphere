@@ -1,46 +1,65 @@
 # StudySphere 📚
+### Smart Task Management and Productivity Web Application
 
-### Smart Task Management Web Application
+StudySphere is a Java-based web application developed to help users organise tasks, manage daily activities and monitor productivity through a centralised dashboard. It provides a structured platform for managing academic, professional and personal tasks.
 
-StudySphere is a Java-based web application designed to help users organize tasks, manage daily activities and monitor their productivity through a centralized dashboard.
+## ✨ Key Features
 
-## ✨ Current Features
-
-- Centralized productivity dashboard
-- College, office and personal workspace overview
-- Task management foundation
-- Clean and user-friendly interface
+- **Centralised Dashboard:** View task statistics and productivity information in one place.
+- **Multiple Workspaces:** Organise activities into College, Office and Personal workspaces.
+- **Task Management:** Create, view, update and delete tasks.
+- **Priority Management:** Assign High, Medium and Low priority levels to tasks.
+- **Deadline Management:** Set due dates and manage task deadlines.
+- **Task Status Tracking:** Track tasks as Pending, In Progress or Completed.
+- **Search and Filtering:** Filter tasks using keywords and task status.
+- **Task Sorting:** Sort tasks by priority, due date and title.
+- **Responsive User Interface:** Access a clean and user-friendly interface across different screen sizes.
 
 ## 🛠️ Technology Stack
 
+**Programming Language**
 - Java 21
-- Spring Boot
-- Maven
-- Thymeleaf
+
+**Frontend Technologies**
 - HTML5
 - CSS3
-- H2 Database
+- JavaScript
+
+**Backend Technologies**
+- Spring Boot
 - Spring Data JPA
+- Hibernate ORM
+- Maven
 
-## 🏗️ Architecture
+**Database**
+- SQL
+- H2 Database
 
-The application follows a layered Spring Boot architecture:
+**Template Engine**
+- Thymeleaf
 
-- Controller: Handles web requests.
-- Service: Manages business logic.
-- Repository: Handles database operations.
-- Model: Represents application data.
-- Templates: Renders web pages using Thymeleaf.
+**Development Tools**
+- IntelliJ IDEA
+- Git
+- GitHub
+
+## 🏗️ Application Architecture
+
+StudySphere follows a layered architecture using Spring Boot:
+
+- **Controller Layer:** Handles HTTP requests and application navigation.
+- **Service Layer:** Implements application logic and task management operations.
+- **Repository Layer:** Manages database access using Spring Data JPA.
+- **Model Layer:** Defines application entities and their attributes.
+- **View Layer:** Uses Thymeleaf, HTML5, CSS3 and JavaScript for the web interface.
 
 ## 🚀 Future Enhancements
 
-- Complete task creation, editing and deletion.
-- Task priorities and deadline management.
-- Advanced search, filtering and sorting.
-- Calendar and reminder integration.
-- Collaborative workspaces.
+- Calendar-based task visualisation.
+- Automated reminders and deadline notifications.
+- Collaborative workspaces with multi-user support.
 - Real-time team collaboration.
-- Productivity analytics.
+- Productivity analytics and reports.
 - AI-powered productivity assistance.
 - Mobile application support.
 
@@ -50,6 +69,9 @@ The application follows a layered Spring Boot architecture:
 
 GitHub: [sakthivel726](https://github.com/sakthivel726)
 
+**Project Repository:**  
+https://github.com/sakthivel726/StudySphere
+
 ---
 
-*StudySphere is actively under development.*
+*StudySphere is an actively developing project focused on Java-based web development, database management and productivity tracking.*
