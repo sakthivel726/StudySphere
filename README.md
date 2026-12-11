@@ -1,65 +1,60 @@
 # StudySphere 📚
 ### Smart Task Management and Productivity Web Application
 
-StudySphere is a Java-based web application developed to help users organise tasks, manage daily activities and monitor productivity through a centralised dashboard. It provides a structured platform for managing academic, professional and personal tasks.
+StudySphere is a full-stack web application designed to help users organise tasks, manage daily activities and monitor productivity through a centralised dashboard. It provides an integrated platform for academic, professional and personal task management.
 
-## ✨ Key Features
+## ✨ Current Features
 
-- **Centralised Dashboard:** View task statistics and productivity information in one place.
+- **Centralised Productivity Dashboard:** Monitor tasks and productivity through a unified dashboard.
 - **Multiple Workspaces:** Organise activities into College, Office and Personal workspaces.
-- **Task Management:** Create, view, update and delete tasks.
-- **Priority Management:** Assign High, Medium and Low priority levels to tasks.
-- **Deadline Management:** Set due dates and manage task deadlines.
-- **Task Status Tracking:** Track tasks as Pending, In Progress or Completed.
-- **Search and Filtering:** Filter tasks using keywords and task status.
-- **Task Sorting:** Sort tasks by priority, due date and title.
-- **Responsive User Interface:** Access a clean and user-friendly interface across different screen sizes.
+- **Complete Task Management:** Create, view, edit and delete tasks.
+- **Priority Management:** Categorise tasks based on priority levels.
+- **Deadline Management:** Set and track task due dates.
+- **Task Status Tracking:** Manage tasks through Pending, In Progress and Completed statuses.
+- **Search, Filtering and Sorting:** Find and organise tasks efficiently.
+- **Calendar-Based Task Visualisation:** View and organise tasks according to their scheduled dates.
+- **Automated Reminders and Notifications:** Receive reminders and notifications for upcoming deadlines and important tasks.
+- **Collaborative Workspaces:** Organise and manage tasks collaboratively across shared workspaces.
+- **Responsive User Interface:** Access the application through a clean and interactive interface.
 
 ## 🛠️ Technology Stack
 
-**Programming Language**
-- Java 21
-
-**Frontend Technologies**
+### Frontend
 - HTML5
 - CSS3
 - JavaScript
+- React.js
 
-**Backend Technologies**
+### Backend
+- Java 21
 - Spring Boot
+- REST APIs
 - Spring Data JPA
 - Hibernate ORM
-- Maven
 
-**Database**
+### Database
+- MySQL
 - SQL
-- H2 Database
 
-**Template Engine**
-- Thymeleaf
-
-**Development Tools**
-- IntelliJ IDEA
+### Development Tools
+- IntelliJ IDEA 2026.3.1
 - Git
 - GitHub
+- Maven
 
 ## 🏗️ Application Architecture
 
-StudySphere follows a layered architecture using Spring Boot:
+StudySphere follows a full-stack architecture:
 
-- **Controller Layer:** Handles HTTP requests and application navigation.
-- **Service Layer:** Implements application logic and task management operations.
-- **Repository Layer:** Manages database access using Spring Data JPA.
-- **Model Layer:** Defines application entities and their attributes.
-- **View Layer:** Uses Thymeleaf, HTML5, CSS3 and JavaScript for the web interface.
+- **Frontend Layer:** Builds the user interface and handles user interactions.
+- **Backend Layer:** Uses Java and Spring Boot to implement business logic and expose REST APIs.
+- **Database Layer:** Uses MySQL to store, retrieve and manage application data.
+- **API Integration:** Connects the frontend with backend services through REST APIs.
 
 ## 🚀 Future Enhancements
 
-- Calendar-based task visualisation.
-- Automated reminders and deadline notifications.
-- Collaborative workspaces with multi-user support.
 - Real-time team collaboration.
-- Productivity analytics and reports.
+- Productivity analytics and detailed reports.
 - AI-powered productivity assistance.
 - Mobile application support.
 
@@ -74,4 +69,4 @@ https://github.com/sakthivel726/StudySphere
 
 ---
 
-*StudySphere is an actively developing project focused on Java-based web development, database management and productivity tracking.*
+*StudySphere is an actively developing full-stack web application focused on productivity management and modern web technologies.*
